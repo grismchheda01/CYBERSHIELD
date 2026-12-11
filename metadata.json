@@ -1,0 +1,6 @@
+{
+  "name": "CYBERSHIELD",
+  "description": "CYBERSHIELD — Secure Today • Safer Tomorrow. A modern, responsive all-in-one cybersecurity platform homepage featuring threat detection, vulnerability analysis, and digital defense tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
